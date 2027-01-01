@@ -7,8 +7,8 @@
 set -eu
 version=${1:?usage: release.sh VERSION [notes]}
 notes=${2:-"Velum $version"}
-code=vam0laa/velum
-old=vam0laa/velum-releases
+code=0xniri/velum
+old=0xniri/velum-releases
 key=${VELUM_KEY:-$HOME/.config/velum-release/signing.pem}
 cd "$(dirname "$0")/.."
 
